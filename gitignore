@@ -1,0 +1,15 @@
+# Tokens y secretos
+*.env
+.env
+token.txt
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Modelo entrenado (pesado, se regenera con el notebook)
+modelo_casas.pkl
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
